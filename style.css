@@ -1,29 +1,65 @@
+.stalinist-one {
+  font-family: "Stalinist One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.splash-regular {
+  font-family: "Splash", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
 * {
-    margin-top: -6px;
-    margin-left: 0;
-    margin-right: 0;
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+body {
+    /* background-image: url('./imgs/background.png'); */
+    background-color: #1B1C5B;
 }
 
 .nav-img {
     height: 300px;
     width: auto;
-    position: relative;
+
+    position: absolute;
+    top:0;
+    left: 0;
+
     z-index: 10;
-    margin-bottom: -298px;
+}
+.nav-img-2 {
+    height: 500px;
+    width: auto;
+
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    z-index: -10;
 }
 
 .navbar {
+    width: 100%;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
     display: flex;
     justify-content: flex-end;
     align-items: center;
+
     background-color: #D9D9D9;
     padding: 15px 100px;
+
     z-index: 1;
 }
 .nav-links {
     width: 75%;
+
     display: flex;
     justify-content: flex-end;
     gap: 10%;
@@ -37,3 +73,35 @@
 .nav-links a:hover {
     color: #D29398;
 }
+
+.title {
+    font-family: "Stalinist One", cursive;
+    font-size: 4rem;
+
+    text-align: center;
+    margin-top: 200px;
+
+    color: white;
+}
+.title:hover {
+    color: black;
+    /* do typing flashing or other cool effect! */
+}
+
+.description {
+    font-family: "Splash", cursive;
+    font-size: 2rem;
+
+    text-align: center;
+
+    color: white;
+}
+
+.asteroids {
+    width: 100%;
+    height: auto;
+    top: 200px;
+    position: absolute;
+    z-index: -11;
+}
+
