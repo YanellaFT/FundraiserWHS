@@ -43,6 +43,10 @@ body {
 
     z-index: 10;
 }
+.nav-img:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s ease;
+}
 .nav-img-2 {
     width: clamp(200px, 35vw, 500px);
     height: auto;
@@ -79,6 +83,8 @@ body {
 
     background-color: #D9D9D9;
     padding: 15px clamp(15px, 4vw, 100px);
+
+    border-radius: 0 0 10px 10px;
     
     z-index: 1;
 }
@@ -196,6 +202,28 @@ body {
     text-align: left;
 }
 
+.github-btn {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0 auto;
+
+    background-color: #D9D9D9;
+    color: black;
+
+    font-family: "Spectral SC", serif;
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    text-decoration: none;
+
+    border-radius: 10px;
+    padding: 15px 30px;
+
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+.github-btn:hover {
+    transform: translateY(-2px);
+    color: #D29398;
+}
+
 .faq-box {
     background-color: #D9D9D9;
     color: black;
@@ -239,6 +267,31 @@ body {
     box-shadow: 0 0 20px #D29398;
     border-radius: 100% 100% 0 0;
 } */
+
+.astronout {
+    width: clamp(150px, 20vw, 300px);
+    height: auto;
+
+    left: 50%;
+    z-index: 10;
+    bottom: 0;
+}
+
+.credits {
+    font-family: "Spectral SC", serif;
+    font-size: clamp(1rem, 2vw, 1.3rem);
+    text-align: center;
+
+    color: black;
+    background-color: #D9D9D9;
+
+    padding: 15px 20px;
+    margin-top: -10px;
+
+    border-radius: 10px 10px 0 0;
+
+    z-index: 5;
+}
 
 @keyframes typing {
     from { width: 0;}
