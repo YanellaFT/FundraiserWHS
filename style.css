@@ -3,6 +3,11 @@
   font-weight: 400;
   font-style: normal;
 }
+.spectral-regular {
+  font-family: "Spectral", serif;
+  font-weight: 400;
+  font-style: normal;
+}
 .stalinist-one {
   font-family: "Stalinist One", sans-serif;
   font-weight: 400;
@@ -127,20 +132,25 @@ body {
 
 .submit-btn {
     display: block;
+    width: fit-content;
     margin: 100px auto 0 auto;
 
-    width: 300px;
-    height: 120px;
-    
-    border-radius: 15px;
+    background-color: #D9D9D9;
+    color: black;
 
-    background-image: url('./imgs/submit-btn.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    font-family: "Spectral SC", serif;
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    text-decoration: none;
+
+    border-radius: 10px;
+    padding: 15px 30px;
+
+    transition: transform 0.2s ease, color 0.2s ease;
 }
+
 .submit-btn:hover {
-    transform: scale(1.05);
+    transform: translateY(-2px);
+    color: #D29398;
 }
 
 .asteroids {
@@ -151,15 +161,78 @@ body {
     z-index: -11;
 }
 
+.content {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
 .section-title {
     font-family: "Spectral SC", serif;
-    font-size: 100px;
+    font-size: clamp(2.5rem, 6vw, 3.5rem);
     color: white;
+
+    margin-top: 120px;
+    margin-bottom: 20px;
+}
+
+.about-txt {
+    font-family: "Spectral", serif;
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+
+    color: white;
+
+    /* text-align: left; */
+}
+.about-list {
+    font-family: "Spectral", serif;
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+
+    color: white;
+
+    list-style-position: inside;
+
+    text-align: left;
+}
+
+.faq-box {
+    background-color: #D9D9D9;
+    color: black;
+
+    font-family: "Spectral", serif;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+.faq-box:hover {
+    transform: translateY(-2px);
+    transition: transform 0.2s ease;
+}
+
+.faq-box summary {
+    font-size: clamp(1.1rem, 2.2vw, 1.4rem);
+
+    list-style:none;
+    cursor: pointer;
+}
+.faq-box summary:hover {
+    color: #D29398;
+    transition: color 0.2s ease;
+    /* transform: scale(1.05); */
+}
+
+.faq-box p {
+    padding: 10px 25px 20px 25px;
+    font-size: clamp(1rem, 1.8vw, 1.2rem);
+    line-height: 1.6;
+    border-top: 1px solid rgba(0, 0, 0, 0.5);
 }
 
 .earth {
     width: 100%;
     bottom: 0%;
+    margin-top: 100px;
 }
 /* flicker or shadow or smth  */
 /* .earth:hover {
