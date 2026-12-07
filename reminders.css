@@ -260,3 +260,12 @@ body {
     transform: translateY(-2px);
     color: #D29398;
 }
+
+@keyframes typing {
+    from { width: 0;}
+    to { width : 100%; }
+}
+
+@keyframes cursor {
+    50% { border-right-color: transparent; }
+}
