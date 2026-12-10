@@ -261,25 +261,63 @@ body {
     border-top: 1px solid rgba(0, 0, 0, 0.5);
 }
 
-.earth {
+.earth-img {
     width: 100%;
-    bottom: 0%;
-    margin-top: 100px;
+    height: auto;
+    /* bottom: -100px; */
+
+    display: block;
+    position: relative;
+
+    z-index: -1;
 }
 /* flicker or shadow or smth  */
 /* .earth:hover {
     box-shadow: 0 0 20px #D29398;
     border-radius: 100% 100% 0 0;
 } */
+ 
+.earth-orbit {
+    position: relative;
+    width: 100%;
 
-.astronout {
+    margin-bottom: 0;
+    padding-top: 160px;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.orbit-txt {
+   position: absolute;
+
+   width: 100%;
+    height: 100%;
+    z-index: 2;
+
+    pointer-events: none;
+}
+
+.orbit-txt text {
+    font-family: "Spectral SC", serif;
+    font-size: clamp(2rem, 1.8vw, 3rem);
+    font-weight: 700;
+
+    fill: #D29398;
+    letter-spacing: 3px;
+}
+
+/* .astronout {
     width: clamp(150px, 20vw, 300px);
     height: auto;
 
     left: 50%;
     z-index: 10;
     bottom: 0;
-}
+} */
 
 .credits {
     font-family: "Spectral SC", serif;
@@ -296,6 +334,10 @@ body {
 
     z-index: 5;
 }
+.credits:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s ease;
+}
 
 @keyframes typing {
     from { width: 0;}
@@ -304,4 +346,13 @@ body {
 
 @keyframes cursor {
     50% { border-right-color: transparent; }
+}
+
+@keyframes spin-earth-text {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
 }

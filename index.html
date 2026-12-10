@@ -88,12 +88,23 @@
             </details>
         </div>
 
-        <img src="./imgs/earth.png" class="earth">
-        <!-- <figure class="earth-orbit">
-            <svg viewBox="0 0 1000 320" class="orbit-txt">
-                <path id="earth-curve"></path>
+        <figure class="earth-orbit">
+            <img src="./imgs/earth.png" class="earth-img">
+
+            <svg viewBox="0 0 1000 320" class="orbit-txt" aria-hidden="true">
+                <defs>
+                    <path id="earth-curve" d="M 80,310 Q 500,-80 920,310"></path>
+                </defs>
+
+                <text transform="translate(0,-150)">
+                    <textPath href="#earth-curve" class="earth-scroll-txt">
+                        Thank you for supporting WHS! *** HACK CLUB *** Thank you for supporting WHS! *** HACK CLUB
+                        <animate attributeName="startOffset" from="-200%" to="100%" dur="14s" repeatCount="indefinite" />
+                    </textPath>
+                </text>
             </svg>
-        </figure> -->
+        </figure>
+
         <!-- <img src="./img/astronout.png" class="astronout"> -->
         <p class="credits">Made by Yanella + WHS CS Club officers</p>
 
